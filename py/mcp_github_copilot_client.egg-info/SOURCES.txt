@@ -1,0 +1,9 @@
+README.md
+setup.py
+py/mcp_client.py
+py/mcp_github_copilot_client.egg-info/PKG-INFO
+py/mcp_github_copilot_client.egg-info/SOURCES.txt
+py/mcp_github_copilot_client.egg-info/dependency_links.txt
+py/mcp_github_copilot_client.egg-info/entry_points.txt
+py/mcp_github_copilot_client.egg-info/requires.txt
+py/mcp_github_copilot_client.egg-info/top_level.txt

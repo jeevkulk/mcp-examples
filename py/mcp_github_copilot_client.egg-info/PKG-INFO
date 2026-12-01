@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: mcp-github-copilot-client
+Version: 0.1.0
+Summary: Example MCP client for the GitHub Copilot MCP server
+Requires-Python: >=3.10
+Requires-Dist: mcp>=2.3.0
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
